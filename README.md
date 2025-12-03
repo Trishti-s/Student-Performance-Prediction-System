@@ -33,7 +33,7 @@ Axios
 Recharts (Data Visualization)
 Tailwind CSS
 
-Backend
+Backend:
 Python
 Flask + Flask-CORS
 Pandas
